@@ -1,0 +1,340 @@
+Create a modern, premium, enterprise-grade IT company website for “ARZA IT SOLUTIONS” inspired by the UI/UX, layout structure, visual hierarchy, animations, and professionalism of the Engitech Home 5 template:
+[Engitech Home 5 Demo](https://wpdemo.archiwp.com/engitech/home-5/?utm_source=chatgpt.com)
+
+IMPORTANT:
+Do NOT directly clone or copy copyrighted assets, logos, text, or branding.
+Use the reference only for inspiration in:
+- layout structure
+- section flow
+- spacing
+- typography hierarchy
+- animation behavior
+- component composition
+- enterprise IT company aesthetics
+
+Build a completely original and modernized version tailored for ARZA IT SOLUTIONS.
+
+==================================================
+🎯 COMPANY PROFILE
+==================================================
+
+Company Name:
+ARZA IT SOLUTIONS
+
+Industry:
+IT Solutions, Software Development, Cloud Services, AI Solutions, Web & Mobile Development, Cybersecurity, IT Consultancy
+
+Target Clients:
+- SMEs
+- Startups
+- Enterprises
+- Government agencies
+- International clients
+
+Brand Personality:
+- Premium
+- Modern
+- Professional
+- Innovative
+- Enterprise-ready
+- Tech-forward
+- Clean & trustworthy
+
+==================================================
+🎨 DESIGN STYLE
+==================================================
+
+Create a world-class SaaS + IT agency style UI inspired by:
+- Stripe
+- Linear
+- Vercel
+- AWS
+- IBM
+- Modern startup aesthetics
+
+Design Requirements:
+- Glassmorphism effects
+- Soft gradients
+- Subtle glow effects
+- Smooth micro-interactions
+- Modern rounded cards
+- Floating UI elements
+- Animated backgrounds
+- Enterprise dashboard-style visuals
+- Pixel-perfect responsive layout
+- Ultra-clean spacing system
+- Premium dark/light blended sections
+
+Use:
+- Modern typography
+- Large bold hero text
+- High-end iconography
+- Gradient CTA buttons
+- Smooth hover transitions
+- Scroll-based animations
+- Motion effects similar to premium SaaS websites
+
+==================================================
+🖥️ WEBSITE STRUCTURE
+==================================================
+
+Create the following sections:
+
+1. HERO SECTION
+- Large headline
+- Strong value proposition
+- Animated gradient background
+- Floating tech cards
+- CTA buttons:
+  - Get Started
+  - Book Consultation
+- Statistics counters
+- Trusted companies section
+
+Example messaging:
+“Empowering Businesses Through Smart Digital Solutions”
+
+2. SERVICES SECTION
+Create modern service cards with hover animation.
+
+Services:
+- Custom Software Development
+- Web Development
+- Mobile App Development
+- Cloud Solutions
+- AI & Automation
+- Cybersecurity
+- UI/UX Design
+- IT Consultancy
+- DevOps & Infrastructure
+- ERP/CRM Development
+
+3. ABOUT SECTION
+- Company introduction
+- Mission & vision
+- Experience highlights
+- Modern image composition
+- Timeline or growth stats
+
+4. WHY CHOOSE US
+Include:
+- Fast delivery
+- Scalable architecture
+- Dedicated support
+- Secure systems
+- Enterprise-grade solutions
+- Agile development
+
+5. TECHNOLOGY STACK
+Display technologies in premium animated grid:
+- React
+- Next.js
+- Node.js
+- Laravel
+- AWS
+- Docker
+- Kubernetes
+- PostgreSQL
+- MongoDB
+- Firebase
+- React Native
+- AI integrations
+
+6. PORTFOLIO / PROJECTS
+Create premium case-study cards with:
+- Project preview
+- Industry tags
+- Results
+- Metrics
+- Smooth hover animation
+
+7. PROCESS SECTION
+Modern timeline:
+- Discovery
+- Planning
+- Design
+- Development
+- Testing
+- Deployment
+- Support
+
+8. TESTIMONIALS
+Use animated testimonial slider with:
+- Client reviews
+- Ratings
+- Company names
+- Professional avatar layout
+
+9. TEAM SECTION
+Modern executive-style team cards with:
+- Profile image
+- Position
+- Social links
+- Hover animation
+
+10. CTA BANNER
+Large conversion-focused CTA section.
+
+11. BLOG SECTION
+Modern blog cards with:
+- Featured image
+- Category
+- Date
+- Read more animation
+
+12. CONTACT SECTION
+Include:
+- Contact form
+- Google map
+- Email
+- Phone
+- Social media links
+
+13. FOOTER
+Enterprise-style footer with:
+- Quick links
+- Services
+- Contact info
+- Newsletter
+- Social links
+
+==================================================
+⚡ UI/UX REQUIREMENTS
+==================================================
+
+- Fully responsive
+- Mobile-first optimization
+- Retina-ready
+- Smooth scrolling
+- Framer Motion animations
+- Lazy loading
+- SEO optimized
+- Accessibility optimized
+- Fast loading performance
+- Sticky transparent navbar
+- Mega menu support
+- Animated counters
+- Skeleton loading states
+- Interactive hover effects
+- Modern loading animation
+
+==================================================
+🧠 DEVELOPMENT REQUIREMENTS
+==================================================
+
+Preferred Stack:
+- Next.js
+- React
+- Tailwind CSS
+- Framer Motion
+- TypeScript
+
+Architecture:
+- Clean architecture
+- Component-based structure
+- Reusable UI components
+- Scalable folder structure
+- SEO-ready pages
+- Dynamic metadata
+- Optimized assets
+
+Create:
+- Reusable section components
+- Reusable cards
+- Modular layouts
+- Centralized theme config
+- Global design system
+
+==================================================
+🎯 EXTRA PREMIUM FEATURES
+==================================================
+
+Add:
+- AI-themed visuals
+- Animated gradient blobs
+- Interactive cursor effects
+- Floating particles
+- Premium SaaS illustrations
+- Enterprise dashboard mockups
+- Dynamic spotlight effects
+- Scroll-triggered animations
+- Advanced CTA sections
+- Animated service icons
+- Modern statistics section
+
+==================================================
+📱 RESPONSIVENESS
+==================================================
+
+Perfect responsiveness for:
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+Ensure:
+- Pixel-perfect alignment
+- No overflow issues
+- Optimized mobile menu
+- Smooth mobile animations
+
+==================================================
+🔍 SEO REQUIREMENTS
+==================================================
+
+Optimize for:
+- ARZA IT SOLUTIONS
+- IT Solutions Company
+- Software Development Services
+- Web Development
+- Mobile App Development
+- Cloud Solutions
+- AI Solutions
+- Cybersecurity Services
+
+Include:
+- Proper semantic HTML
+- Schema markup
+- OpenGraph tags
+- Meta descriptions
+- Optimized heading hierarchy
+
+==================================================
+🎨 COLOR SYSTEM
+==================================================
+
+Use a premium enterprise palette:
+Primary:
+- Deep blue
+- Electric blue
+- Purple gradients
+
+Accent:
+- Cyan
+- Violet
+- Soft neon glow
+
+Background:
+- Dark navy
+- White sections
+- Glass overlays
+
+==================================================
+🚀 FINAL OUTPUT EXPECTATION
+==================================================
+
+The final website should feel like:
+- A billion-dollar IT company
+- Enterprise SaaS platform
+- Silicon Valley tech startup
+- Premium modern agency
+
+Focus heavily on:
+- visual polish
+- spacing consistency
+- premium animations
+- conversion-focused UI/UX
+- enterprise trust signals
+- modern SaaS aesthetics
+
+Make the design significantly more modern and visually superior than the original reference website while keeping the same professional IT company feel and section structure.
