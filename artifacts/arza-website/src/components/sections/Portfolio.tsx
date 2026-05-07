@@ -91,9 +91,7 @@ const itemVariants = {
 
 export function Portfolio() {
   return (
-    <section id="portfolio" className="py-24 bg-background relative overflow-hidden">
-      <div className="absolute top-0 left-1/4 w-[600px] h-64 bg-violet-600/10 blur-[120px] pointer-events-none rounded-full" />
-
+    <section id="portfolio" className="py-24 bg-white relative overflow-hidden">
       <div className="container mx-auto px-4 md:px-6 relative z-10">
         <motion.div
           className="text-center max-w-3xl mx-auto mb-16"
@@ -102,11 +100,11 @@ export function Portfolio() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <span className="text-primary font-semibold tracking-wider uppercase text-sm mb-2 block">Our Work</span>
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Featured <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-violet-400">Projects</span>
+          <span className="text-blue-600 font-semibold tracking-wider uppercase text-sm mb-2 block">Our Work</span>
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+            Featured <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-violet-500">Projects</span>
           </h2>
-          <p className="text-slate-400 text-lg">
+          <p className="text-slate-500 text-lg">
             From mobile apps to enterprise platforms — a look at what we've shipped for clients and as our own products.
           </p>
         </motion.div>
@@ -114,9 +112,9 @@ export function Portfolio() {
         {/* Recent Mobile Apps — Featured */}
         <div className="mb-14">
           <div className="flex items-center gap-3 mb-6">
-            <Smartphone className="w-5 h-5 text-violet-400" />
-            <h3 className="text-lg font-bold text-white">Recent Mobile Apps</h3>
-            <span className="text-xs px-2 py-0.5 rounded-full bg-violet-500/20 border border-violet-500/30 text-violet-300 font-semibold">Latest</span>
+            <Smartphone className="w-5 h-5 text-violet-600" />
+            <h3 className="text-lg font-bold text-slate-800">Recent Mobile Apps</h3>
+            <span className="text-xs px-2 py-0.5 rounded-full bg-violet-100 border border-violet-200 text-violet-600 font-semibold">Latest</span>
           </div>
 
           <motion.div
@@ -124,8 +122,8 @@ export function Portfolio() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="glass-card rounded-2xl overflow-hidden group transition-all duration-300 relative"
-            style={{ borderColor: "rgba(124,58,237,0.25)" }}
+            className="light-card rounded-2xl overflow-hidden group transition-all duration-300 relative hover:shadow-xl"
+            style={{ borderColor: "rgba(139,92,246,0.2)" }}
           >
             <div className="absolute top-4 right-4 z-20">
               <span className="flex items-center gap-1 text-xs font-bold px-3 py-1 rounded-full bg-gradient-to-r from-violet-600 to-fuchsia-500 text-white shadow-lg">
@@ -134,29 +132,29 @@ export function Portfolio() {
             </div>
 
             <div className="grid md:grid-cols-2 gap-0">
-              {/* Visual side */}
+              {/* Visual side — keep dark gradient for contrast */}
               <div
                 className="h-56 md:h-auto relative overflow-hidden min-h-[220px]"
-                style={{ background: "radial-gradient(ellipse at center, rgba(124,58,237,0.2) 0%, transparent 70%)" }}
+                style={{ background: "linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4c1d95 100%)" }}
               >
-                <div className="absolute inset-0 bg-gradient-to-br from-violet-600 to-fuchsia-500 opacity-15 group-hover:opacity-25 transition-opacity duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-br from-violet-600/30 to-fuchsia-500/20" />
                 <div className="absolute inset-0 flex items-center justify-center gap-6">
                   <div className="flex flex-col items-center gap-2">
-                    <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-violet-600 to-fuchsia-500 flex items-center justify-center shadow-2xl">
+                    <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-violet-500 to-fuchsia-500 flex items-center justify-center shadow-2xl">
                       <span className="text-white font-black text-3xl">b</span>
                     </div>
-                    <span className="text-white/60 text-xs font-medium">BizHub</span>
+                    <span className="text-white/70 text-xs font-medium">BizHub</span>
                   </div>
                   <div className="flex flex-col gap-3">
-                    <div className="glass-card rounded-xl px-3 py-2 flex items-center gap-2 backdrop-blur-md">
+                    <div className="bg-white/10 backdrop-blur border border-white/20 rounded-xl px-3 py-2 flex items-center gap-2">
                       <SiAppstore className="text-blue-400 text-base flex-shrink-0" />
                       <span className="text-xs text-white font-medium">App Store</span>
                     </div>
-                    <div className="glass-card rounded-xl px-3 py-2 flex items-center gap-2 backdrop-blur-md">
+                    <div className="bg-white/10 backdrop-blur border border-white/20 rounded-xl px-3 py-2 flex items-center gap-2">
                       <SiGoogleplay className="text-green-400 text-base flex-shrink-0" />
                       <span className="text-xs text-white font-medium">Google Play</span>
                     </div>
-                    <div className="glass-card rounded-xl px-3 py-2 text-center">
+                    <div className="bg-white/10 backdrop-blur border border-white/20 rounded-xl px-3 py-2 text-center">
                       <div className="text-amber-400 text-xs font-bold flex items-center justify-center gap-1">
                         <Star className="w-3 h-3 fill-amber-400" /> 5.0 Rating
                       </div>
@@ -164,27 +162,27 @@ export function Portfolio() {
                   </div>
                 </div>
                 <div className="absolute top-4 left-4">
-                  <span className="text-xs font-semibold px-3 py-1 rounded-full bg-gradient-to-r from-violet-600 to-fuchsia-500 text-white">
+                  <span className="text-xs font-semibold px-3 py-1 rounded-full bg-white/10 border border-white/20 text-white">
                     Mobile App
                   </span>
                 </div>
               </div>
 
               {/* Info side */}
-              <div className="p-8 flex flex-col justify-center">
+              <div className="p-8 flex flex-col justify-center bg-white">
                 <div className="flex items-center gap-2 mb-1">
-                  <span className="text-xs text-violet-400 font-semibold uppercase tracking-wider">Business App</span>
+                  <span className="text-xs text-violet-600 font-semibold uppercase tracking-wider">Business App</span>
                 </div>
-                <h3 className="text-2xl font-black text-white mb-1">BizHub Portal</h3>
-                <p className="text-slate-500 text-sm mb-3 font-medium">
-                  Also available as: <span className="text-slate-300">"bizHub"</span> on Google Play
+                <h3 className="text-2xl font-black text-slate-900 mb-1">BizHub Portal</h3>
+                <p className="text-slate-400 text-sm mb-3 font-medium">
+                  Also available as: <span className="text-slate-600">"bizHub"</span> on Google Play
                 </p>
-                <p className="text-slate-400 text-sm leading-relaxed mb-5">
+                <p className="text-slate-500 text-sm leading-relaxed mb-5">
                   A full-featured business service marketplace that connects customers with trusted local providers. Features promo reels, instant booking, rewards & deals, and a dedicated business promotion platform. Built for iOS and Android.
                 </p>
                 <div className="flex flex-wrap gap-2 mb-6">
                   {["iOS & Android", "100+ Downloads", "Business & Services"].map((m, i) => (
-                    <span key={i} className="text-xs px-2 py-1 rounded-md bg-white/5 border border-white/10 text-slate-300 font-medium">{m}</span>
+                    <span key={i} className="text-xs px-2 py-1 rounded-md bg-slate-100 border border-slate-200 text-slate-600 font-medium">{m}</span>
                   ))}
                 </div>
                 <div className="flex flex-wrap gap-3">
@@ -192,7 +190,7 @@ export function Portfolio() {
                     href="https://apps.apple.com/us/app/bizhub-portal/id6749847447"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 text-white text-sm font-semibold hover:opacity-90 transition-opacity shadow-lg"
+                    className="flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 text-white text-sm font-semibold hover:opacity-90 transition-opacity shadow-md"
                   >
                     <SiAppstore className="text-base" />
                     App Store
@@ -202,7 +200,7 @@ export function Portfolio() {
                     href="https://play.google.com/store/apps/details?id=com.bizHub.app"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-green-600 to-emerald-500 text-white text-sm font-semibold hover:opacity-90 transition-opacity shadow-lg"
+                    className="flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-green-600 to-emerald-500 text-white text-sm font-semibold hover:opacity-90 transition-opacity shadow-md"
                   >
                     <SiGoogleplay className="text-base" />
                     Google Play
@@ -217,8 +215,8 @@ export function Portfolio() {
         {/* Web Projects */}
         <div>
           <div className="flex items-center gap-3 mb-6">
-            <Globe className="w-5 h-5 text-blue-400" />
-            <h3 className="text-lg font-bold text-white">Web Projects</h3>
+            <Globe className="w-5 h-5 text-blue-600" />
+            <h3 className="text-lg font-bold text-slate-800">Web Projects</h3>
           </div>
 
           <motion.div
@@ -232,40 +230,37 @@ export function Portfolio() {
               <motion.div
                 key={index}
                 variants={itemVariants}
-                className="glass-card rounded-2xl overflow-hidden group hover:-translate-y-2 transition-all duration-300"
+                className="light-card light-card-hover rounded-2xl overflow-hidden group hover:-translate-y-2 transition-all duration-300"
               >
                 {/* Thumbnail */}
                 <div
-                  className="h-44 relative overflow-hidden flex items-center justify-center"
-                  style={{ background: `radial-gradient(ellipse at center, ${project.bgGlow} 0%, transparent 70%)` }}
+                  className="h-40 relative overflow-hidden flex items-center justify-center"
+                  style={{ background: `radial-gradient(ellipse at center, ${project.bgGlow} 0%, #f8fafc 70%)` }}
                 >
-                  <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient} opacity-10 group-hover:opacity-20 transition-opacity duration-500`} />
-
-                  {/* Project logo placeholder with initials */}
-                  <div className={`w-20 h-20 rounded-2xl bg-gradient-to-br ${project.gradient} flex items-center justify-center shadow-xl z-10`}>
-                    <span className="text-white font-black text-xl tracking-tight">{project.initial}</span>
+                  <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient} opacity-5 group-hover:opacity-10 transition-opacity duration-500`} />
+                  <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${project.gradient} flex items-center justify-center shadow-lg z-10`}>
+                    <span className="text-white font-black text-lg tracking-tight">{project.initial}</span>
                   </div>
-
-                  <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity z-20">
-                    <div className="w-8 h-8 rounded-full bg-white/10 backdrop-blur flex items-center justify-center">
-                      <ArrowUpRight className="w-4 h-4 text-white" />
+                  <div className="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity z-20">
+                    <div className="w-8 h-8 rounded-full bg-white shadow-md border border-slate-100 flex items-center justify-center">
+                      <ArrowUpRight className="w-4 h-4 text-slate-600" />
                     </div>
                   </div>
                 </div>
 
                 {/* Content */}
-                <div className="p-5">
-                  <h3 className="text-base font-bold text-white mb-1 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-blue-400 group-hover:to-violet-400 transition-all duration-300">
+                <div className="p-5 bg-white">
+                  <h3 className="text-base font-bold text-slate-800 mb-1 group-hover:text-blue-600 transition-colors duration-300">
                     {project.title}
                   </h3>
-                  <p className="text-slate-400 text-sm mb-4 leading-relaxed">{project.description}</p>
+                  <p className="text-slate-500 text-sm mb-4 leading-relaxed">{project.description}</p>
 
                   {/* Tech stack */}
-                  <div className="flex flex-wrap gap-2">
+                  <div className="flex flex-wrap gap-1.5">
                     {project.tech.map((tech, i) => (
                       <span
                         key={i}
-                        className="flex items-center gap-1 text-xs px-2 py-1 rounded-md bg-white/5 border border-white/10 text-slate-300 font-medium"
+                        className="flex items-center gap-1 text-xs px-2 py-1 rounded-md bg-slate-50 border border-slate-200 text-slate-600 font-medium"
                       >
                         {techIconMap[tech] && <span className="text-sm">{techIconMap[tech]}</span>}
                         {tech}
