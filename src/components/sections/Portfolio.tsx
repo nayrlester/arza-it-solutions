@@ -99,14 +99,6 @@ const gridProjects: GridProject[] = [
       "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=960&q=82",
   },
   {
-    id: "analytics",
-    title: "Operations analytics suite",
-    categoryLine: "Ideas / Technology",
-    filters: ["ideas", "technology"],
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=960&q=82",
-  },
-  {
     id: "integration",
     title: "API & integration layer",
     categoryLine: "Technology / Development",
